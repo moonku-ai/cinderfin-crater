@@ -1,3 +1,6 @@
+// Cinderfin Crater entrypoint: hands in the crater-lake fishing game under game/
+// (four zones, bait blends, tension/dart/snag fight) plus its four screenshots,
+// writing the judge dossier exactly as the vendored make.fun library builds it.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
